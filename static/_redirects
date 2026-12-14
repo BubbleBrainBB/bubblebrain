@@ -1,2 +1,7 @@
 # 示例重定向规则
 # /old-url    /new-url    301
+
+# Keep retired URLs from serving cached copies on Cloudflare Pages.
+/posts/%E4%B8%80%E4%BA%9B%E9%9A%8F%E7%AC%94/  /posts/  302
+/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/  /tags/  302
+/og-images/%E4%B8%80%E4%BA%9B%E9%9A%8F%E7%AC%94.png  /og-images/og-image.png  302
